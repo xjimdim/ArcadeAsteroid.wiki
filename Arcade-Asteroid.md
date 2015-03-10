@@ -1,5 +1,3 @@
-# Arcade Asteroid 
-
 ![Arcade Asteroid by XjiMDim](https://github.com/xjimdim/ArcadeAsteroid/blob/master/screencaptures/logo.jpg)
 ***
 
